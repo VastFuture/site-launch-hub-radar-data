@@ -1,11 +1,11 @@
 {
   "schemaVersion": "steam-radar-data-v1",
-  "runId": "steam-radar:2026-12-01T05",
-  "scheduledAt": "2026-12-01T05:12:07.622Z",
-  "collectedAt": "2026-12-01T05:12:07.622Z",
-  "collectorVersion": "68e9a1b6141c91a5c2f998c2086f16bad22c6019",
-  "payloadPath": "steam/runs/2026-12-01T05-12-07Z.json",
-  "payloadSha256": "16a110b7c56e1fecb9578028195cf5bb0d69a65579980c19301519a35e1e4c05",
+  "runId": "steam-radar:2026-12-02T00",
+  "scheduledAt": "2026-12-02T00:26:01.049Z",
+  "collectedAt": "2026-12-02T00:26:01.049Z",
+  "collectorVersion": "c1c4dc42c09ce2f6a30f539db43a9ba216860321",
+  "payloadPath": "steam/runs/2026-12-02T00-26-01Z.json",
+  "payloadSha256": "619e72a46e031e3a723c900f40155c5116f2e465d3a05c02b91d03d73261b441",
   "gameCount": 50,
   "snapshotCount": 15,
   "providerStatus": {
@@ -14,5 +14,5 @@
     "googleSuggest": "CACHED",
     "serp": "CACHED"
   },
-  "generatedAt": "2026-12-01T05:12:07.622Z"
+  "generatedAt": "2026-12-02T00:26:01.049Z"
 }
