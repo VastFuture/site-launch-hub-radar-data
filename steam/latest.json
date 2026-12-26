@@ -1,9 +1,9 @@
 {
   "schemaVersion": "steam-radar-data-v1",
-  "runId": "steam-radar:2026-12-25T23",
-  "scheduledAt": "2026-12-25T23:13:13.274Z",
-  "collectedAt": "2026-12-25T23:13:13.274Z",
-  "collectorVersion": "af16f861b71b40e80434912f6aaf401223e72a30",
+  "runId": "steam-radar:2026-12-26T03",
+  "scheduledAt": "2026-12-26T03:24:24.311Z",
+  "collectedAt": "2026-12-26T03:24:24.311Z",
+  "collectorVersion": "a93ab7319f8905b494da6d55497e94a69864cfab",
   "source": {
     "name": "Steam Search",
     "url": "https://store.steampowered.com/search/results/?query&start=0&count=50&sort_by=Released_DESC&supportedlang=english&infinite=1&json=1",
@@ -18,13 +18,1645 @@
   "items": [
     {
       "game": {
+        "appId": "5519820",
+        "title": "BUBBA PEG SURVIVORS",
+        "url": "https://store.steampowered.com/app/5519820/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5519820/c8282521c2d2175d8a655bed20d998a3fb46dc1e/capsule_231x87.jpg?t=1798253857",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          723991,
+          3843,
+          3859,
+          42804,
+          6621,
+          4136,
+          1685
+        ],
+        "kind": "game",
+        "priceLabel": "$2.39",
+        "isFree": false,
+        "discountPercent": 20,
+        "reviewLabel": null,
+        "score": 54,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 20%"
+        ],
+        "keywordIdeas": [
+          "BUBBA PEG SURVIVORS wiki",
+          "BUBBA PEG SURVIVORS guide",
+          "BUBBA PEG SURVIVORS walkthrough",
+          "BUBBA PEG SURVIVORS best build",
+          "BUBBA PEG SURVIVORS tier list",
+          "BUBBA PEG SURVIVORS map",
+          "BUBBA PEG SURVIVORS boss guide",
+          "BUBBA PEG SURVIVORS items",
+          "BUBBA PEG SURVIVORS weapons",
+          "BUBBA PEG SURVIVORS codes",
+          "BUBBA PEG SURVIVORS achievements",
+          "BUBBA PEG SURVIVORS calculator"
+        ],
+        "currentPlayers": 5,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 5,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5672160",
+        "title": "Space Beans: Crystal Calamity",
+        "url": "https://store.steampowered.com/app/5672160/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5672160/75219e62a0e33a4add7b47c8d44aefdf5c2f457b/capsule_231x87.jpg?t=1798253658",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          19,
+          42804,
+          1625,
+          5379,
+          3959,
+          4255,
+          3871
+        ],
+        "kind": "game",
+        "priceLabel": "$1.99",
+        "isFree": false,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 50,
+        "signals": [
+          "24 小时发布窗口"
+        ],
+        "keywordIdeas": [
+          "Space Beans: Crystal Calamity wiki",
+          "Space Beans: Crystal Calamity guide",
+          "Space Beans: Crystal Calamity walkthrough",
+          "Space Beans: Crystal Calamity best build",
+          "Space Beans: Crystal Calamity tier list",
+          "Space Beans: Crystal Calamity map",
+          "Space Beans: Crystal Calamity boss guide",
+          "Space Beans: Crystal Calamity items",
+          "Space Beans: Crystal Calamity weapons",
+          "Space Beans: Crystal Calamity codes",
+          "Space Beans: Crystal Calamity achievements",
+          "Space Beans: Crystal Calamity calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5849660",
+        "title": "Suaka - Sanctuary Life Demo",
+        "url": "https://store.steampowered.com/app/5849660/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5849660/5db8026142a1e02960a76b025dd206bc06f2c7f3/capsule_231x87.jpg?t=1798253244",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          97376,
+          552282,
+          1654,
+          597,
+          599,
+          1643,
+          30358
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "Suaka - Sanctuary Life Demo wiki",
+          "Suaka - Sanctuary Life Demo guide",
+          "Suaka - Sanctuary Life Demo walkthrough",
+          "Suaka - Sanctuary Life Demo best build",
+          "Suaka - Sanctuary Life Demo tier list",
+          "Suaka - Sanctuary Life Demo map",
+          "Suaka - Sanctuary Life Demo boss guide",
+          "Suaka - Sanctuary Life Demo items",
+          "Suaka - Sanctuary Life Demo weapons",
+          "Suaka - Sanctuary Life Demo codes",
+          "Suaka - Sanctuary Life Demo achievements",
+          "Suaka - Sanctuary Life Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "4696300",
+        "title": "WraithGather Demo",
+        "url": "https://store.steampowered.com/app/4696300/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4696300/c78cacbdc94e9738fa7458b7249830545efbb9ea/capsule_231x87.jpg?t=1798252554",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          21,
+          6971,
+          1664,
+          3871,
+          3835,
+          1667,
+          3834
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "WraithGather Demo wiki",
+          "WraithGather Demo guide",
+          "WraithGather Demo walkthrough",
+          "WraithGather Demo best build",
+          "WraithGather Demo tier list",
+          "WraithGather Demo map",
+          "WraithGather Demo boss guide",
+          "WraithGather Demo items",
+          "WraithGather Demo weapons",
+          "WraithGather Demo codes",
+          "WraithGather Demo achievements",
+          "WraithGather Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "4908860",
+        "title": "Kanade Escape",
+        "url": "https://store.steampowered.com/app/4908860/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908860/136abda685143d1ee3862354b5c5dc1b053a3cb6/capsule_231x87.jpg?t=1798252170",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          6650,
+          122,
+          1684,
+          4085,
+          4726,
+          1720,
+          3834
+        ],
+        "kind": "game",
+        "priceLabel": "$12.99",
+        "isFree": false,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 66,
+        "signals": [
+          "24 小时发布窗口",
+          "攻略意图：escape"
+        ],
+        "keywordIdeas": [
+          "Kanade Escape wiki",
+          "Kanade Escape guide",
+          "Kanade Escape walkthrough",
+          "Kanade Escape best build",
+          "Kanade Escape tier list",
+          "Kanade Escape map",
+          "Kanade Escape boss guide",
+          "Kanade Escape items",
+          "Kanade Escape weapons",
+          "Kanade Escape codes",
+          "Kanade Escape achievements",
+          "Kanade Escape calculator"
+        ],
+        "currentPlayers": 11,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "validate",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 11,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5789340",
+        "title": "Swarmy Ramy Demo",
+        "url": "https://store.steampowered.com/app/5789340/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5789340/cae9a4de86f8c5d77383a3bf7f5ff63bdb05f65a/capsule_231x87.jpg?t=1798252427",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          9,
+          3959,
+          723991,
+          11095,
+          42804,
+          19,
+          4711
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "Swarmy Ramy Demo wiki",
+          "Swarmy Ramy Demo guide",
+          "Swarmy Ramy Demo walkthrough",
+          "Swarmy Ramy Demo best build",
+          "Swarmy Ramy Demo tier list",
+          "Swarmy Ramy Demo map",
+          "Swarmy Ramy Demo boss guide",
+          "Swarmy Ramy Demo items",
+          "Swarmy Ramy Demo weapons",
+          "Swarmy Ramy Demo codes",
+          "Swarmy Ramy Demo achievements",
+          "Swarmy Ramy Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5443930",
+        "title": "Idle Dojo",
+        "url": "https://store.steampowered.com/app/5443930/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5443930/189b71954cbebb3de49c9eccc624f9aabb5c9b88/capsule_231x87.jpg?t=1798252626",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          615955,
+          560542,
+          492,
+          122,
+          7208,
+          4085,
+          4057
+        ],
+        "kind": "game",
+        "priceLabel": "$6.79",
+        "isFree": false,
+        "discountPercent": 15,
+        "reviewLabel": null,
+        "score": 70,
+        "signals": [
+          "24 小时发布窗口",
+          "攻略意图：idle",
+          "首发折扣 15%"
+        ],
+        "keywordIdeas": [
+          "Idle Dojo wiki",
+          "Idle Dojo guide",
+          "Idle Dojo walkthrough",
+          "Idle Dojo best build",
+          "Idle Dojo tier list",
+          "Idle Dojo map",
+          "Idle Dojo boss guide",
+          "Idle Dojo items",
+          "Idle Dojo weapons",
+          "Idle Dojo codes",
+          "Idle Dojo achievements",
+          "Idle Dojo calculator"
+        ],
+        "currentPlayers": 1,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "validate",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 1,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "4598920",
+        "title": "The Pyroxene Ages",
+        "url": "https://store.steampowered.com/app/4598920/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4598920/7e960c76af7286bbff7fab952824c7fcbb193e09/capsule_231x87.jpg?t=1798250015",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          122,
+          21,
+          1716,
+          454187,
+          1646,
+          3959,
+          1720
+        ],
+        "kind": "game",
+        "priceLabel": "$5.94",
+        "isFree": false,
+        "discountPercent": 15,
+        "reviewLabel": null,
+        "score": 54,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 15%"
+        ],
+        "keywordIdeas": [
+          "The Pyroxene Ages wiki",
+          "The Pyroxene Ages guide",
+          "The Pyroxene Ages walkthrough",
+          "The Pyroxene Ages best build",
+          "The Pyroxene Ages tier list",
+          "The Pyroxene Ages map",
+          "The Pyroxene Ages boss guide",
+          "The Pyroxene Ages items",
+          "The Pyroxene Ages weapons",
+          "The Pyroxene Ages codes",
+          "The Pyroxene Ages achievements",
+          "The Pyroxene Ages calculator"
+        ],
+        "currentPlayers": 1,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 1,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5633730",
+        "title": "Montamon",
+        "url": "https://store.steampowered.com/app/5633730/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5633730/bc11cba89cfbb9e220727050b5bbddc85cbea654/capsule_231x87.jpg?t=1798249005",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          19,
+          597,
+          1084988,
+          1774,
+          5379,
+          916648,
+          14139
+        ],
+        "kind": "game",
+        "priceLabel": "$0.59",
+        "isFree": false,
+        "discountPercent": 40,
+        "reviewLabel": null,
+        "score": 58,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 40%"
+        ],
+        "keywordIdeas": [
+          "Montamon wiki",
+          "Montamon guide",
+          "Montamon walkthrough",
+          "Montamon best build",
+          "Montamon tier list",
+          "Montamon map",
+          "Montamon boss guide",
+          "Montamon items",
+          "Montamon weapons",
+          "Montamon codes",
+          "Montamon achievements",
+          "Montamon calculator"
+        ],
+        "currentPlayers": 0,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 0,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "4901490",
+        "title": "Knock on Fate：Metamorphosis Skin Pack I",
+        "url": "https://store.steampowered.com/app/4901490/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4901490/8a34e97f140b729f7e84d92c1ec03251e273a945/capsule_231x87.jpg?t=1798248318",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          9,
+          113,
+          492,
+          597,
+          599
+        ],
+        "kind": "dlc",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 20,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "Knock on Fate：Metamorphosis Skin Pack I wiki",
+          "Knock on Fate：Metamorphosis Skin Pack I guide",
+          "Knock on Fate：Metamorphosis Skin Pack I walkthrough",
+          "Knock on Fate：Metamorphosis Skin Pack I best build",
+          "Knock on Fate：Metamorphosis Skin Pack I tier list",
+          "Knock on Fate：Metamorphosis Skin Pack I map",
+          "Knock on Fate：Metamorphosis Skin Pack I boss guide",
+          "Knock on Fate：Metamorphosis Skin Pack I items",
+          "Knock on Fate：Metamorphosis Skin Pack I weapons",
+          "Knock on Fate：Metamorphosis Skin Pack I codes",
+          "Knock on Fate：Metamorphosis Skin Pack I achievements",
+          "Knock on Fate：Metamorphosis Skin Pack I calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5592650",
+        "title": "Everpixel",
+        "url": "https://store.steampowered.com/app/5592650/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5592650/9b2d68f61dbb4e286d7b91f50120f157bca177ee/capsule_231x87.jpg?t=1798247396",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          3964,
+          122,
+          9,
+          21725,
+          4747,
+          3993,
+          14139
+        ],
+        "kind": "game",
+        "priceLabel": "$7.49",
+        "isFree": false,
+        "discountPercent": 25,
+        "reviewLabel": null,
+        "score": 56,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 25%"
+        ],
+        "keywordIdeas": [
+          "Everpixel wiki",
+          "Everpixel guide",
+          "Everpixel walkthrough",
+          "Everpixel best build",
+          "Everpixel tier list",
+          "Everpixel map",
+          "Everpixel boss guide",
+          "Everpixel items",
+          "Everpixel weapons",
+          "Everpixel codes",
+          "Everpixel achievements",
+          "Everpixel calculator"
+        ],
+        "currentPlayers": 0,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 0,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "3625250",
+        "title": "Square Off",
+        "url": "https://store.steampowered.com/app/3625250/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3625250/bec9e40cbb31de293c487716bf506cceab3ac5f1/capsule_231x87.jpg?t=1798246563",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "tagIds": [
+          19,
+          5547,
+          1685,
+          4758,
+          1662,
+          597,
+          1775
+        ],
+        "kind": "game",
+        "priceLabel": "$5.59",
+        "isFree": false,
+        "discountPercent": 30,
+        "reviewLabel": null,
+        "score": 56,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 30%"
+        ],
+        "keywordIdeas": [
+          "Square Off wiki",
+          "Square Off guide",
+          "Square Off walkthrough",
+          "Square Off best build",
+          "Square Off tier list",
+          "Square Off map",
+          "Square Off boss guide",
+          "Square Off items",
+          "Square Off weapons",
+          "Square Off codes",
+          "Square Off achievements",
+          "Square Off calculator"
+        ],
+        "currentPlayers": 0,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 0,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5898140",
+        "title": "Earthmation Demo",
+        "url": "https://store.steampowered.com/app/5898140/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5898140/204c35cb3cb87672887563105ca7b8eb739c90ae/capsule_231x87.jpg?t=1798245999",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          599,
+          9,
+          3810,
+          1643,
+          3871,
+          6815,
+          3964
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "Earthmation Demo wiki",
+          "Earthmation Demo guide",
+          "Earthmation Demo walkthrough",
+          "Earthmation Demo best build",
+          "Earthmation Demo tier list",
+          "Earthmation Demo map",
+          "Earthmation Demo boss guide",
+          "Earthmation Demo items",
+          "Earthmation Demo weapons",
+          "Earthmation Demo codes",
+          "Earthmation Demo achievements",
+          "Earthmation Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5806830",
+        "title": "Cobra Boulevard Demo",
+        "url": "https://store.steampowered.com/app/5806830/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5806830/96076fa81851d57e4aa0cc0a9a3058bdeec28b40/capsule_231x87.jpg?t=1798245270",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          1646,
+          4158,
+          4106,
+          4191,
+          19,
+          6052,
+          4791
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "Cobra Boulevard Demo wiki",
+          "Cobra Boulevard Demo guide",
+          "Cobra Boulevard Demo walkthrough",
+          "Cobra Boulevard Demo best build",
+          "Cobra Boulevard Demo tier list",
+          "Cobra Boulevard Demo map",
+          "Cobra Boulevard Demo boss guide",
+          "Cobra Boulevard Demo items",
+          "Cobra Boulevard Demo weapons",
+          "Cobra Boulevard Demo codes",
+          "Cobra Boulevard Demo achievements",
+          "Cobra Boulevard Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5862160",
+        "title": "An Incremental Game About Shredding The Internet Demo",
+        "url": "https://store.steampowered.com/app/5862160/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5862160/442c1a688c98d2e969fcce89c547cb32a6e28d41/capsule_231x87.jpg?t=1798245088",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          615955,
+          560542,
+          255534,
+          597,
+          599,
+          12472,
+          1698
+        ],
+        "kind": "demo",
+        "priceLabel": "Free",
+        "isFree": true,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 42,
+        "signals": [
+          "24 小时发布窗口",
+          "免费游玩"
+        ],
+        "keywordIdeas": [
+          "An Incremental Game About Shredding The Internet Demo wiki",
+          "An Incremental Game About Shredding The Internet Demo guide",
+          "An Incremental Game About Shredding The Internet Demo walkthrough",
+          "An Incremental Game About Shredding The Internet Demo best build",
+          "An Incremental Game About Shredding The Internet Demo tier list",
+          "An Incremental Game About Shredding The Internet Demo map",
+          "An Incremental Game About Shredding The Internet Demo boss guide",
+          "An Incremental Game About Shredding The Internet Demo items",
+          "An Incremental Game About Shredding The Internet Demo weapons",
+          "An Incremental Game About Shredding The Internet Demo codes",
+          "An Incremental Game About Shredding The Internet Demo achievements",
+          "An Incremental Game About Shredding The Internet Demo calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "skip",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5772990",
+        "title": "Salty Pop!",
+        "url": "https://store.steampowered.com/app/5772990/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5772990/4483762fe626df957b5df8276d70b64542601f56/capsule_231x87.jpg?t=1798244355",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          1665,
+          597,
+          1664,
+          13577,
+          1773,
+          3871,
+          4305
+        ],
+        "kind": "game",
+        "priceLabel": "$1.00",
+        "isFree": false,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 50,
+        "signals": [
+          "24 小时发布窗口"
+        ],
+        "keywordIdeas": [
+          "Salty Pop! wiki",
+          "Salty Pop! guide",
+          "Salty Pop! walkthrough",
+          "Salty Pop! best build",
+          "Salty Pop! tier list",
+          "Salty Pop! map",
+          "Salty Pop! boss guide",
+          "Salty Pop! items",
+          "Salty Pop! weapons",
+          "Salty Pop! codes",
+          "Salty Pop! achievements",
+          "Salty Pop! calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5772310",
+        "title": "AI-VJ - Anime DJ Visuals",
+        "url": "https://store.steampowered.com/app/5772310/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5772310/15a4c3c0fca3d7a08ae23a4f7bc46ba62744512e/capsule_231x87.jpg?t=1798243651",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "tagIds": [
+          872,
+          492,
+          113,
+          784,
+          84,
+          87,
+          1027
+        ],
+        "kind": "game",
+        "priceLabel": "$4.49",
+        "isFree": false,
+        "discountPercent": 10,
+        "reviewLabel": null,
+        "score": 52,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 10%"
+        ],
+        "keywordIdeas": [
+          "AI-VJ - Anime DJ Visuals wiki",
+          "AI-VJ - Anime DJ Visuals guide",
+          "AI-VJ - Anime DJ Visuals walkthrough",
+          "AI-VJ - Anime DJ Visuals best build",
+          "AI-VJ - Anime DJ Visuals tier list",
+          "AI-VJ - Anime DJ Visuals map",
+          "AI-VJ - Anime DJ Visuals boss guide",
+          "AI-VJ - Anime DJ Visuals items",
+          "AI-VJ - Anime DJ Visuals weapons",
+          "AI-VJ - Anime DJ Visuals codes",
+          "AI-VJ - Anime DJ Visuals achievements",
+          "AI-VJ - Anime DJ Visuals calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5188910",
+        "title": "Mokkoji",
+        "url": "https://store.steampowered.com/app/5188910/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5188910/8d3c9687e775e6dc6b8f3f502eb11bcf44a3d3d0/capsule_231x87.jpg?t=1798243206",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win",
+          "mac"
+        ],
+        "tagIds": [
+          597,
+          10235,
+          4202,
+          599,
+          97376,
+          4182,
+          3859
+        ],
+        "kind": "game",
+        "priceLabel": "$4.49",
+        "isFree": false,
+        "discountPercent": 10,
+        "reviewLabel": null,
+        "score": 52,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 10%"
+        ],
+        "keywordIdeas": [
+          "Mokkoji wiki",
+          "Mokkoji guide",
+          "Mokkoji walkthrough",
+          "Mokkoji best build",
+          "Mokkoji tier list",
+          "Mokkoji map",
+          "Mokkoji boss guide",
+          "Mokkoji items",
+          "Mokkoji weapons",
+          "Mokkoji codes",
+          "Mokkoji achievements",
+          "Mokkoji calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "4810470",
+        "title": "Once Apond a Time",
+        "url": "https://store.steampowered.com/app/4810470/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4810470/683ac018654eaf367b985c5f3b6e82386382a6df/capsule_231x87.jpg?t=1798242845",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win",
+          "mac"
+        ],
+        "tagIds": [
+          1742,
+          11014,
+          4975,
+          1654,
+          1695,
+          597,
+          21
+        ],
+        "kind": "game",
+        "priceLabel": "$3.39",
+        "isFree": false,
+        "discountPercent": 15,
+        "reviewLabel": null,
+        "score": 54,
+        "signals": [
+          "24 小时发布窗口",
+          "首发折扣 15%"
+        ],
+        "keywordIdeas": [
+          "Once Apond a Time wiki",
+          "Once Apond a Time guide",
+          "Once Apond a Time walkthrough",
+          "Once Apond a Time best build",
+          "Once Apond a Time tier list",
+          "Once Apond a Time map",
+          "Once Apond a Time boss guide",
+          "Once Apond a Time items",
+          "Once Apond a Time weapons",
+          "Once Apond a Time codes",
+          "Once Apond a Time achievements",
+          "Once Apond a Time calculator"
+        ],
+        "currentPlayers": 0,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 40,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": {
+        "currentPlayers": 0,
+        "reviewTotal": null,
+        "reviewPositive": null,
+        "reviewNegative": null
+      },
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5917480",
+        "title": "BLOOD IRON - Supporter Pack",
+        "url": "https://store.steampowered.com/app/5917480/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5917480/d42ff76d51f9e1d4f4e17a65bd8c4ee7a926691b/capsule_231x87.jpg?t=1798242834",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win",
+          "linux"
+        ],
+        "tagIds": [
+          19
+        ],
+        "kind": "game",
+        "priceLabel": "$0.99",
+        "isFree": false,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 50,
+        "signals": [
+          "24 小时发布窗口"
+        ],
+        "keywordIdeas": [
+          "BLOOD IRON - Supporter Pack wiki",
+          "BLOOD IRON - Supporter Pack guide",
+          "BLOOD IRON - Supporter Pack walkthrough",
+          "BLOOD IRON - Supporter Pack best build",
+          "BLOOD IRON - Supporter Pack tier list",
+          "BLOOD IRON - Supporter Pack map",
+          "BLOOD IRON - Supporter Pack boss guide",
+          "BLOOD IRON - Supporter Pack items",
+          "BLOOD IRON - Supporter Pack weapons",
+          "BLOOD IRON - Supporter Pack codes",
+          "BLOOD IRON - Supporter Pack achievements",
+          "BLOOD IRON - Supporter Pack calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
+        "appId": "5525850",
+        "title": "Lunar Legend",
+        "url": "https://store.steampowered.com/app/5525850/",
+        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5525850/2283b14a1514adba955f30a2b2bcb966df7e62b1/capsule_231x87.jpg?t=1798241966",
+        "releaseDate": "Dec 25, 2026",
+        "releaseDateIso": "2026-12-25T00:00:00.000Z",
+        "daysSinceRelease": 1,
+        "platforms": [
+          "win"
+        ],
+        "tagIds": [
+          19,
+          21,
+          4106,
+          1773,
+          1774,
+          4885,
+          3834
+        ],
+        "kind": "game",
+        "priceLabel": "$4.99",
+        "isFree": false,
+        "discountPercent": 0,
+        "reviewLabel": null,
+        "score": 50,
+        "signals": [
+          "24 小时发布窗口"
+        ],
+        "keywordIdeas": [
+          "Lunar Legend wiki",
+          "Lunar Legend guide",
+          "Lunar Legend walkthrough",
+          "Lunar Legend best build",
+          "Lunar Legend tier list",
+          "Lunar Legend map",
+          "Lunar Legend boss guide",
+          "Lunar Legend items",
+          "Lunar Legend weapons",
+          "Lunar Legend codes",
+          "Lunar Legend achievements",
+          "Lunar Legend calculator"
+        ],
+        "currentPlayers": null,
+        "playerDelta3h": null,
+        "reviewTotal": null,
+        "reviewDelta6h": null,
+        "evidenceCoverage": 20,
+        "siteScore": null,
+        "confidenceScore": 20,
+        "momentumScore": null,
+        "searchDemandScore": null,
+        "serpOpportunityScore": null,
+        "competitorCount": null,
+        "action": "watch",
+        "confidence": "low",
+        "reasonCodes": [],
+        "missingEvidence": [
+          "PLAYER_HISTORY_3H",
+          "SEARCH",
+          "SERP"
+        ],
+        "searchQueries": [],
+        "matchedIntents": [],
+        "serpProvider": null,
+        "serpResults": [],
+        "trend14d": [],
+        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
+        "watched": false
+      },
+      "live": null,
+      "search": null,
+      "serp": null
+    },
+    {
+      "game": {
         "appId": "4849600",
         "title": "The Rise Of The Slime King",
         "url": "https://store.steampowered.com/app/4849600/",
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4849600/72753fb6e967a97db801c479f22e8cd36e74fae1/capsule_231x87.jpg?t=1798239351",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -105,7 +1737,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4356870/7b868a6069a18419b35a1887241dd333ec4bd56b/capsule_231x87.jpg?t=1798239341",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -180,7 +1812,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5178860/db997b7b9abebdb2269250751092eca30e798ceb/capsule_231x87.jpg?t=1798237083",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -256,7 +1888,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5789620/abac22ceecf48eea2befcc7a0d8e5293ed811b5f/capsule_231x87.jpg?t=1798236119",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win",
           "mac"
@@ -338,7 +1970,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5777740/93872885782239fccf718483860387e5a7fa4cd9/capsule_231x87.jpg?t=1798235645",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -413,7 +2045,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4939110/ae87d5f1af0d25de288cd9baee0e5cfc8e232603/capsule_231x87.jpg?t=1798235503",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -489,7 +2121,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4427770/9d91892437dcef143b9648139f5ddeeff4aa41ab/capsule_231x87_alt_assets_0.jpg?t=1798233173",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -564,7 +2196,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5778500/49e512410283fa4a00b3799b5e774445c32dc5c8/capsule_231x87.jpg?t=1798232611",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -640,7 +2272,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5036990/cbe092e93cd19836113a40a4936f9d93268a02b6/capsule_231x87.jpg?t=1798235280",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -677,7 +2309,7 @@
           "Terrible Forest Management achievements",
           "Terrible Forest Management calculator"
         ],
-        "currentPlayers": 0,
+        "currentPlayers": 1,
         "playerDelta3h": null,
         "reviewTotal": null,
         "reviewDelta6h": null,
@@ -705,7 +2337,7 @@
         "watched": false
       },
       "live": {
-        "currentPlayers": 0,
+        "currentPlayers": 1,
         "reviewTotal": null,
         "reviewPositive": null,
         "reviewNegative": null
@@ -721,7 +2353,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5129020/1fd62a36282727805e41bb88ac9975c491e9e1c2/capsule_231x87.jpg?t=1798231484",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win",
           "mac"
@@ -797,7 +2429,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5001600/b4d680d7339a8ef116edfd069b395ffd4ec78e8e/capsule_231x87.jpg?t=1798230907",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win",
           "linux"
@@ -879,7 +2511,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5601650/7f46b9154b86856c528a0276119e70865aedadf2/capsule_231x87.jpg?t=1798230896",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -954,7 +2586,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5670390/7c68d4fa08ba1b2c4cc957b2bfa0bfb2cc316bd2/capsule_231x87.jpg?t=1798229719",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1030,7 +2662,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5625470/c270ca2898fdbc25d6e53a7458ba6a52988d04a1/capsule_231x87.jpg?t=1798229629",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1106,7 +2738,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5640700/53cdf547232ac86471dc19da71948fa4dd3a2649/capsule_231x87.jpg?t=1798229475",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1182,7 +2814,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4871060/c2c98c9f0651b4eb6c5677464227690388d2a542/capsule_231x87.jpg?t=1798229377",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1258,7 +2890,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5832720/ba44a19afe655e52d67030b9386a97ae9f5141f7/capsule_231x87.jpg?t=1798228876",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1334,7 +2966,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5791570/b958c757831cfee006700c0aefda819c84d4c69f/capsule_231x87.jpg?t=1798228866",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1411,7 +3043,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5790740/3d4af52ae8b2e5c2ca6606421de86c6fba978c91/capsule_231x87.jpg?t=1798228834",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1487,7 +3119,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5790730/a6b277591ca17906e112a4db3ec4392c38ab2f89/capsule_231x87.jpg?t=1798228830",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1563,7 +3195,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5790720/ec2c6524a6eada6364468d5d3551621366c34e43/capsule_231x87.jpg?t=1798228815",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1639,7 +3271,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5785770/a688fff2c9b46b06914a488ccba524f6cca110a4/capsule_231x87.jpg?t=1798228391",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1715,7 +3347,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3754310/1b06d8ab7dbe182b8dc7a6e755a100707216c24a/capsule_231x87.jpg?t=1798227814",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win",
           "linux"
@@ -1791,7 +3423,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5630790/ec8fea091e7f4a7bdd81b5e426929ef6fa1f2a15/capsule_231x87.jpg?t=1798227031",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win",
           "linux"
@@ -1868,7 +3500,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4586360/9a5c5151f6816c66aed20e05cd7f6a46b4a16212/capsule_231x87.jpg?t=1798225819",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -1905,7 +3537,7 @@
           "Iskarn Project achievements",
           "Iskarn Project calculator"
         ],
-        "currentPlayers": 1,
+        "currentPlayers": 0,
         "playerDelta3h": null,
         "reviewTotal": null,
         "reviewDelta6h": null,
@@ -1933,7 +3565,7 @@
         "watched": false
       },
       "live": {
-        "currentPlayers": 1,
+        "currentPlayers": 0,
         "reviewTotal": null,
         "reviewPositive": null,
         "reviewNegative": null
@@ -1949,7 +3581,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5785830/b3fc5a52ae4c875acf07ab9f18fd7bf0beba3071/capsule_231x87.jpg?t=1798225586",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -2021,7 +3653,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5604580/eb5fe86b2dcab4ba8f849f4dc31249b625a061ed/capsule_231x87.jpg?t=1798225295",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -2102,7 +3734,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5715020/0ed528b6d1e965055a067e894f22f1db29c56ae0/capsule_231x87.jpg?t=1798225287",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -2178,7 +3810,7 @@
         "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5360810/6d65ca92e750110363de174498e49caa3927dcae/capsule_231x87.jpg?t=1798225206",
         "releaseDate": "Dec 25, 2026",
         "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "platforms": [
           "win"
         ],
@@ -2215,7 +3847,7 @@
           "The Last Vending Machine achievements",
           "The Last Vending Machine calculator"
         ],
-        "currentPlayers": 1,
+        "currentPlayers": 3,
         "playerDelta3h": null,
         "reviewTotal": null,
         "reviewDelta6h": null,
@@ -2243,1644 +3875,7 @@
         "watched": false
       },
       "live": {
-        "currentPlayers": 1,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5320030",
-        "title": "Cold Start",
-        "url": "https://store.steampowered.com/app/5320030/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5320030/0f0485845225e9815ff6694bbcdaa3f1515d20da/capsule_231x87.jpg?t=1798235160",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "linux"
-        ],
-        "tagIds": [
-          3834,
-          11014,
-          1664,
-          7208,
-          21,
-          3871,
-          4191
-        ],
-        "kind": "game",
-        "priceLabel": "$9.00",
-        "isFree": false,
-        "discountPercent": 10,
-        "reviewLabel": null,
-        "score": 52,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 10%"
-        ],
-        "keywordIdeas": [
-          "Cold Start wiki",
-          "Cold Start guide",
-          "Cold Start walkthrough",
-          "Cold Start best build",
-          "Cold Start tier list",
-          "Cold Start map",
-          "Cold Start boss guide",
-          "Cold Start items",
-          "Cold Start weapons",
-          "Cold Start codes",
-          "Cold Start achievements",
-          "Cold Start calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5768810",
-        "title": "Tea Fungus Demo",
-        "url": "https://store.steampowered.com/app/5768810/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5768810/ae17143c3092e09114eb08035a3efca32653695d/capsule_231x87.jpg?t=1798224452",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          220585,
-          9,
-          599,
-          7332,
-          8945,
-          1645,
-          1662
-        ],
-        "kind": "demo",
-        "priceLabel": "Free",
-        "isFree": true,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 42,
-        "signals": [
-          "24 小时发布窗口",
-          "免费游玩"
-        ],
-        "keywordIdeas": [
-          "Tea Fungus Demo wiki",
-          "Tea Fungus Demo guide",
-          "Tea Fungus Demo walkthrough",
-          "Tea Fungus Demo best build",
-          "Tea Fungus Demo tier list",
-          "Tea Fungus Demo map",
-          "Tea Fungus Demo boss guide",
-          "Tea Fungus Demo items",
-          "Tea Fungus Demo weapons",
-          "Tea Fungus Demo codes",
-          "Tea Fungus Demo achievements",
-          "Tea Fungus Demo calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "skip",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5716210",
-        "title": "RubbleFront",
-        "url": "https://store.steampowered.com/app/5716210/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5716210/5149cc86cdef013993c3b78065c0fb69356e24a7/capsule_231x87.jpg?t=1798224181",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "mac"
-        ],
-        "tagIds": [
-          14139,
-          3959,
-          1741,
-          1708,
-          4684,
-          7569,
-          1759
-        ],
-        "kind": "game",
-        "priceLabel": "$4.99",
-        "isFree": false,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 50,
-        "signals": [
-          "24 小时发布窗口"
-        ],
-        "keywordIdeas": [
-          "RubbleFront wiki",
-          "RubbleFront guide",
-          "RubbleFront walkthrough",
-          "RubbleFront best build",
-          "RubbleFront tier list",
-          "RubbleFront map",
-          "RubbleFront boss guide",
-          "RubbleFront items",
-          "RubbleFront weapons",
-          "RubbleFront codes",
-          "RubbleFront achievements",
-          "RubbleFront calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5711700",
-        "title": "LobbyVerse",
-        "url": "https://store.steampowered.com/app/5711700/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5711700/1b70a3a844366b828e8fbec8c00e056175cedaf9/capsule_231x87.jpg?t=1798223385",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "linux"
-        ],
-        "tagIds": [
-          5547,
-          4102,
-          3814,
-          1775,
-          1774,
-          19,
-          597
-        ],
-        "kind": "game",
-        "priceLabel": "$6.39",
-        "isFree": false,
-        "discountPercent": 20,
-        "reviewLabel": null,
-        "score": 54,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 20%"
-        ],
-        "keywordIdeas": [
-          "LobbyVerse wiki",
-          "LobbyVerse guide",
-          "LobbyVerse walkthrough",
-          "LobbyVerse best build",
-          "LobbyVerse tier list",
-          "LobbyVerse map",
-          "LobbyVerse boss guide",
-          "LobbyVerse items",
-          "LobbyVerse weapons",
-          "LobbyVerse codes",
-          "LobbyVerse achievements",
-          "LobbyVerse calculator"
-        ],
-        "currentPlayers": 1,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 1,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5552760",
-        "title": "BlueTunes",
-        "url": "https://store.steampowered.com/app/5552760/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5552760/eb31f66956cdc51c781e69ced2eb6a05412c2512/capsule_231x87.jpg?t=1798222642",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "mac",
-          "linux"
-        ],
-        "tagIds": [
-          87,
-          1027,
-          1621,
-          603297,
-          8013
-        ],
-        "kind": "game",
-        "priceLabel": "$1.19",
-        "isFree": false,
-        "discountPercent": 40,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 40%"
-        ],
-        "keywordIdeas": [
-          "BlueTunes wiki",
-          "BlueTunes guide",
-          "BlueTunes walkthrough",
-          "BlueTunes best build",
-          "BlueTunes tier list",
-          "BlueTunes map",
-          "BlueTunes boss guide",
-          "BlueTunes items",
-          "BlueTunes weapons",
-          "BlueTunes codes",
-          "BlueTunes achievements",
-          "BlueTunes calculator"
-        ],
-        "currentPlayers": 0,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 0,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5596610",
-        "title": "零点夜巡 Demo",
-        "url": "https://store.steampowered.com/app/5596610/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5596610/a8bbc92b6e63c951bcfbc8551f8b1720f355fe4b/capsule_231x87.jpg?t=1798226244",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          3834,
-          21,
-          5900,
-          3839,
-          1721,
-          6971,
-          7743
-        ],
-        "kind": "demo",
-        "priceLabel": "Free",
-        "isFree": true,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 42,
-        "signals": [
-          "24 小时发布窗口",
-          "免费游玩"
-        ],
-        "keywordIdeas": [
-          "零点夜巡 Demo wiki",
-          "零点夜巡 Demo guide",
-          "零点夜巡 Demo walkthrough",
-          "零点夜巡 Demo best build",
-          "零点夜巡 Demo tier list",
-          "零点夜巡 Demo map",
-          "零点夜巡 Demo boss guide",
-          "零点夜巡 Demo items",
-          "零点夜巡 Demo weapons",
-          "零点夜巡 Demo codes",
-          "零点夜巡 Demo achievements",
-          "零点夜巡 Demo calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "skip",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5729700",
-        "title": "Lumi: A Cat in the Mist - Fur Pack",
-        "url": "https://store.steampowered.com/app/5729700/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5729700/3ea70fd57d9d522461fbed0a1fbf53ef4b130d7a/capsule_231x87.jpg?t=1798221844",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          19,
-          21,
-          492,
-          597,
-          599
-        ],
-        "kind": "game",
-        "priceLabel": "$1.99",
-        "isFree": false,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 50,
-        "signals": [
-          "24 小时发布窗口"
-        ],
-        "keywordIdeas": [
-          "Lumi: A Cat in the Mist - Fur Pack wiki",
-          "Lumi: A Cat in the Mist - Fur Pack guide",
-          "Lumi: A Cat in the Mist - Fur Pack walkthrough",
-          "Lumi: A Cat in the Mist - Fur Pack best build",
-          "Lumi: A Cat in the Mist - Fur Pack tier list",
-          "Lumi: A Cat in the Mist - Fur Pack map",
-          "Lumi: A Cat in the Mist - Fur Pack boss guide",
-          "Lumi: A Cat in the Mist - Fur Pack items",
-          "Lumi: A Cat in the Mist - Fur Pack weapons",
-          "Lumi: A Cat in the Mist - Fur Pack codes",
-          "Lumi: A Cat in the Mist - Fur Pack achievements",
-          "Lumi: A Cat in the Mist - Fur Pack calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5871800",
-        "title": "Idle WW2: Steel Tide Demo",
-        "url": "https://store.steampowered.com/app/5871800/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5871800/68f30636ec49be2a2c5c61a4b28d32a8982d842f/capsule_231x87.jpg?t=1798221785",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          599,
-          615955,
-          4236,
-          4150,
-          560542,
-          1084988,
-          4684
-        ],
-        "kind": "demo",
-        "priceLabel": "Free",
-        "isFree": true,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "攻略意图：idle",
-          "免费游玩"
-        ],
-        "keywordIdeas": [
-          "Idle WW2: Steel Tide Demo wiki",
-          "Idle WW2: Steel Tide Demo guide",
-          "Idle WW2: Steel Tide Demo walkthrough",
-          "Idle WW2: Steel Tide Demo best build",
-          "Idle WW2: Steel Tide Demo tier list",
-          "Idle WW2: Steel Tide Demo map",
-          "Idle WW2: Steel Tide Demo boss guide",
-          "Idle WW2: Steel Tide Demo items",
-          "Idle WW2: Steel Tide Demo weapons",
-          "Idle WW2: Steel Tide Demo codes",
-          "Idle WW2: Steel Tide Demo achievements",
-          "Idle WW2: Steel Tide Demo calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5780850",
-        "title": "Word Wager",
-        "url": "https://store.steampowered.com/app/5780850/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5780850/5242cc89191ce24c67cb84bd7c57a29976ef3bf7/capsule_231x87.jpg?t=1798221659",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "mac"
-        ],
-        "tagIds": [
-          24003,
-          597,
-          1665,
-          71389,
-          17770,
-          4182,
-          3871
-        ],
-        "kind": "game",
-        "priceLabel": "$4.99",
-        "isFree": false,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 50,
-        "signals": [
-          "24 小时发布窗口"
-        ],
-        "keywordIdeas": [
-          "Word Wager wiki",
-          "Word Wager guide",
-          "Word Wager walkthrough",
-          "Word Wager best build",
-          "Word Wager tier list",
-          "Word Wager map",
-          "Word Wager boss guide",
-          "Word Wager items",
-          "Word Wager weapons",
-          "Word Wager codes",
-          "Word Wager achievements",
-          "Word Wager calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5412050",
-        "title": "UnLoop: Flat As Your Ass",
-        "url": "https://store.steampowered.com/app/5412050/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5412050/a4163cb91fa4b8d49cb7b392100c870d62689361/capsule_231x87.jpg?t=1798221618",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          6625,
-          1685,
-          3843,
-          769306,
-          1664,
-          4136,
-          5923
-        ],
-        "kind": "game",
-        "priceLabel": "$5.10",
-        "isFree": false,
-        "discountPercent": 83,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 83%"
-        ],
-        "keywordIdeas": [
-          "UnLoop: Flat As Your Ass wiki",
-          "UnLoop: Flat As Your Ass guide",
-          "UnLoop: Flat As Your Ass walkthrough",
-          "UnLoop: Flat As Your Ass best build",
-          "UnLoop: Flat As Your Ass tier list",
-          "UnLoop: Flat As Your Ass map",
-          "UnLoop: Flat As Your Ass boss guide",
-          "UnLoop: Flat As Your Ass items",
-          "UnLoop: Flat As Your Ass weapons",
-          "UnLoop: Flat As Your Ass codes",
-          "UnLoop: Flat As Your Ass achievements",
-          "UnLoop: Flat As Your Ass calculator"
-        ],
-        "currentPlayers": 21,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 21,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5288740",
-        "title": "Lumi: A Cat in the Mist",
-        "url": "https://store.steampowered.com/app/5288740/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5288740/86d7ddd3bdd1e7501198090cf5e6294990b7fd03/capsule_231x87.jpg?t=1798221888",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          597,
-          1687,
-          3834,
-          21,
-          7702,
-          4726,
-          5716
-        ],
-        "kind": "game",
-        "priceLabel": "$11.99",
-        "isFree": false,
-        "discountPercent": 20,
-        "reviewLabel": null,
-        "score": 54,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 20%"
-        ],
-        "keywordIdeas": [
-          "Lumi: A Cat in the Mist wiki",
-          "Lumi: A Cat in the Mist guide",
-          "Lumi: A Cat in the Mist walkthrough",
-          "Lumi: A Cat in the Mist best build",
-          "Lumi: A Cat in the Mist tier list",
-          "Lumi: A Cat in the Mist map",
-          "Lumi: A Cat in the Mist boss guide",
-          "Lumi: A Cat in the Mist items",
-          "Lumi: A Cat in the Mist weapons",
-          "Lumi: A Cat in the Mist codes",
-          "Lumi: A Cat in the Mist achievements",
-          "Lumi: A Cat in the Mist calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "4415430",
-        "title": "Achievement Atelier",
-        "url": "https://store.steampowered.com/app/4415430/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4415430/e981e50a47df3dee607fd0874d454e6b41ac6029/capsule_231x87.jpg?t=1798221579",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          597,
-          1698,
-          1654,
-          4182,
-          1681,
-          492
-        ],
-        "kind": "game",
-        "priceLabel": "$0.89",
-        "isFree": false,
-        "discountPercent": 10,
-        "reviewLabel": null,
-        "score": 52,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 10%"
-        ],
-        "keywordIdeas": [
-          "Achievement Atelier wiki",
-          "Achievement Atelier guide",
-          "Achievement Atelier walkthrough",
-          "Achievement Atelier best build",
-          "Achievement Atelier tier list",
-          "Achievement Atelier map",
-          "Achievement Atelier boss guide",
-          "Achievement Atelier items",
-          "Achievement Atelier weapons",
-          "Achievement Atelier codes",
-          "Achievement Atelier achievements",
-          "Achievement Atelier calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5885130",
-        "title": "Neon Fracture: Shattered Nexus Demo",
-        "url": "https://store.steampowered.com/app/5885130/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5885130/99cdf81771fb8bd955d08388b11b3088b5bba975/capsule_231x87.jpg?t=1798221345",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          4758,
-          4885,
-          1773,
-          5547,
-          19,
-          4791,
-          1734
-        ],
-        "kind": "demo",
-        "priceLabel": "Free",
-        "isFree": true,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 42,
-        "signals": [
-          "24 小时发布窗口",
-          "免费游玩"
-        ],
-        "keywordIdeas": [
-          "Neon Fracture: Shattered Nexus Demo wiki",
-          "Neon Fracture: Shattered Nexus Demo guide",
-          "Neon Fracture: Shattered Nexus Demo walkthrough",
-          "Neon Fracture: Shattered Nexus Demo best build",
-          "Neon Fracture: Shattered Nexus Demo tier list",
-          "Neon Fracture: Shattered Nexus Demo map",
-          "Neon Fracture: Shattered Nexus Demo boss guide",
-          "Neon Fracture: Shattered Nexus Demo items",
-          "Neon Fracture: Shattered Nexus Demo weapons",
-          "Neon Fracture: Shattered Nexus Demo codes",
-          "Neon Fracture: Shattered Nexus Demo achievements",
-          "Neon Fracture: Shattered Nexus Demo calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "skip",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5631290",
-        "title": "Totally Qualified",
-        "url": "https://store.steampowered.com/app/5631290/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5631290/5c1288557c723722f9e093366be0a94c207a6ab0/capsule_231x87.jpg?t=1798220230",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          3843,
-          19,
-          1685,
-          3968,
-          1673,
-          1719,
-          3839
-        ],
-        "kind": "game",
-        "priceLabel": "$4.79",
-        "isFree": false,
-        "discountPercent": 20,
-        "reviewLabel": null,
-        "score": 54,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 20%"
-        ],
-        "keywordIdeas": [
-          "Totally Qualified wiki",
-          "Totally Qualified guide",
-          "Totally Qualified walkthrough",
-          "Totally Qualified best build",
-          "Totally Qualified tier list",
-          "Totally Qualified map",
-          "Totally Qualified boss guide",
-          "Totally Qualified items",
-          "Totally Qualified weapons",
-          "Totally Qualified codes",
-          "Totally Qualified achievements",
-          "Totally Qualified calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "4770630",
-        "title": "Shelf Preservation",
-        "url": "https://store.steampowered.com/app/4770630/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4770630/e5dec433b96d20347039a35c63ac4053635d77b3/capsule_231x87.jpg?t=1798218514",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          597,
-          599,
-          9,
-          1664,
-          1738,
-          615955,
-          560542
-        ],
-        "kind": "game",
-        "priceLabel": "$2.99",
-        "isFree": false,
-        "discountPercent": 25,
-        "reviewLabel": null,
-        "score": 56,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 25%"
-        ],
-        "keywordIdeas": [
-          "Shelf Preservation wiki",
-          "Shelf Preservation guide",
-          "Shelf Preservation walkthrough",
-          "Shelf Preservation best build",
-          "Shelf Preservation tier list",
-          "Shelf Preservation map",
-          "Shelf Preservation boss guide",
-          "Shelf Preservation items",
-          "Shelf Preservation weapons",
-          "Shelf Preservation codes",
-          "Shelf Preservation achievements",
-          "Shelf Preservation calculator"
-        ],
-        "currentPlayers": 2,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 2,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5571590",
-        "title": "Alien Dating Simulator Demo",
-        "url": "https://store.steampowered.com/app/5571590/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5571590/bf94849324522e50c2133ce5355a5ada5a7bf6d9/capsule_231x87.jpg?t=1798218421",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          4486,
-          4947,
-          1755,
-          3799,
-          597,
-          599,
-          9551
-        ],
-        "kind": "demo",
-        "priceLabel": "Free",
-        "isFree": true,
-        "discountPercent": 0,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "攻略意图：simulator",
-          "免费游玩"
-        ],
-        "keywordIdeas": [
-          "Alien Dating Simulator Demo wiki",
-          "Alien Dating Simulator Demo guide",
-          "Alien Dating Simulator Demo walkthrough",
-          "Alien Dating Simulator Demo best build",
-          "Alien Dating Simulator Demo tier list",
-          "Alien Dating Simulator Demo map",
-          "Alien Dating Simulator Demo boss guide",
-          "Alien Dating Simulator Demo items",
-          "Alien Dating Simulator Demo weapons",
-          "Alien Dating Simulator Demo codes",
-          "Alien Dating Simulator Demo achievements",
-          "Alien Dating Simulator Demo calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "3129900",
-        "title": "Murmurs of Fear - A whisper of loneliness",
-        "url": "https://store.steampowered.com/app/3129900/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3129900/c6e125bb547b3bd11929616624b3e50e75b06c94/capsule_231x87.jpg?t=1798218104",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          1667,
-          4667,
-          4064,
-          4345,
-          4166,
-          21,
-          1721
-        ],
-        "kind": "game",
-        "priceLabel": "$6.74",
-        "isFree": false,
-        "discountPercent": 25,
-        "reviewLabel": null,
-        "score": 56,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 25%"
-        ],
-        "keywordIdeas": [
-          "Murmurs of Fear - A whisper of loneliness wiki",
-          "Murmurs of Fear - A whisper of loneliness guide",
-          "Murmurs of Fear - A whisper of loneliness walkthrough",
-          "Murmurs of Fear - A whisper of loneliness best build",
-          "Murmurs of Fear - A whisper of loneliness tier list",
-          "Murmurs of Fear - A whisper of loneliness map",
-          "Murmurs of Fear - A whisper of loneliness boss guide",
-          "Murmurs of Fear - A whisper of loneliness items",
-          "Murmurs of Fear - A whisper of loneliness weapons",
-          "Murmurs of Fear - A whisper of loneliness codes",
-          "Murmurs of Fear - A whisper of loneliness achievements",
-          "Murmurs of Fear - A whisper of loneliness calculator"
-        ],
-        "currentPlayers": 2,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 2,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5639180",
-        "title": "Toys vs. Monsters",
-        "url": "https://store.steampowered.com/app/5639180/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5639180/1fc2e867419ad3b3acb9cc01224fbfae16ba1445/capsule_231x87.jpg?t=1798218058",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          9,
-          1645,
-          4195,
-          7481,
-          4726,
-          4004,
-          4305
-        ],
-        "kind": "game",
-        "priceLabel": "$5.59",
-        "isFree": false,
-        "discountPercent": 30,
-        "reviewLabel": null,
-        "score": 56,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 30%"
-        ],
-        "keywordIdeas": [
-          "Toys vs. Monsters wiki",
-          "Toys vs. Monsters guide",
-          "Toys vs. Monsters walkthrough",
-          "Toys vs. Monsters best build",
-          "Toys vs. Monsters tier list",
-          "Toys vs. Monsters map",
-          "Toys vs. Monsters boss guide",
-          "Toys vs. Monsters items",
-          "Toys vs. Monsters weapons",
-          "Toys vs. Monsters codes",
-          "Toys vs. Monsters achievements",
-          "Toys vs. Monsters calculator"
-        ],
-        "currentPlayers": 0,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 0,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5768300",
-        "title": "Sawedoffmysteries for Kids: The Rainy Day Band",
-        "url": "https://store.steampowered.com/app/5768300/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5768300/9a5127a7e8a73b4ef153e79c43dc61fe4e670b59/capsule_231x87.jpg?t=1798217459",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          1738,
-          597,
-          1664,
-          1698,
-          3871,
-          4726,
-          4305
-        ],
-        "kind": "game",
-        "priceLabel": "$1.79",
-        "isFree": false,
-        "discountPercent": 40,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 40%"
-        ],
-        "keywordIdeas": [
-          "Sawedoffmysteries for Kids: The Rainy Day Band wiki",
-          "Sawedoffmysteries for Kids: The Rainy Day Band guide",
-          "Sawedoffmysteries for Kids: The Rainy Day Band walkthrough",
-          "Sawedoffmysteries for Kids: The Rainy Day Band best build",
-          "Sawedoffmysteries for Kids: The Rainy Day Band tier list",
-          "Sawedoffmysteries for Kids: The Rainy Day Band map",
-          "Sawedoffmysteries for Kids: The Rainy Day Band boss guide",
-          "Sawedoffmysteries for Kids: The Rainy Day Band items",
-          "Sawedoffmysteries for Kids: The Rainy Day Band weapons",
-          "Sawedoffmysteries for Kids: The Rainy Day Band codes",
-          "Sawedoffmysteries for Kids: The Rainy Day Band achievements",
-          "Sawedoffmysteries for Kids: The Rainy Day Band calculator"
-        ],
-        "currentPlayers": 0,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 0,
-        "reviewTotal": null,
-        "reviewPositive": null,
-        "reviewNegative": null
-      },
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5530100",
-        "title": "Kotatsu Cat",
-        "url": "https://store.steampowered.com/app/5530100/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5530100/971d4f74586e6f0658ee21cb73baa4f4bfac2a8f/capsule_231x87.jpg?t=1798217388",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win",
-          "mac"
-        ],
-        "tagIds": [
-          1664,
-          12057,
-          597,
-          3871,
-          4726,
-          1654,
-          552282
-        ],
-        "kind": "game",
-        "priceLabel": "$1.59",
-        "isFree": false,
-        "discountPercent": 20,
-        "reviewLabel": null,
-        "score": 54,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 20%"
-        ],
-        "keywordIdeas": [
-          "Kotatsu Cat wiki",
-          "Kotatsu Cat guide",
-          "Kotatsu Cat walkthrough",
-          "Kotatsu Cat best build",
-          "Kotatsu Cat tier list",
-          "Kotatsu Cat map",
-          "Kotatsu Cat boss guide",
-          "Kotatsu Cat items",
-          "Kotatsu Cat weapons",
-          "Kotatsu Cat codes",
-          "Kotatsu Cat achievements",
-          "Kotatsu Cat calculator"
-        ],
-        "currentPlayers": null,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 20,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": null,
-      "search": null,
-      "serp": null
-    },
-    {
-      "game": {
-        "appId": "5768350",
-        "title": "Sawedoffmysteries for Kids: The Pond Walk",
-        "url": "https://store.steampowered.com/app/5768350/",
-        "capsuleUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5768350/2b15d41c2c01e72ba31add957e3ebfaaef91823d/capsule_231x87.jpg?t=1798217383",
-        "releaseDate": "Dec 25, 2026",
-        "releaseDateIso": "2026-12-25T00:00:00.000Z",
-        "daysSinceRelease": 0,
-        "platforms": [
-          "win"
-        ],
-        "tagIds": [
-          1738,
-          597,
-          1664,
-          1698,
-          3871,
-          4726,
-          4305
-        ],
-        "kind": "game",
-        "priceLabel": "$1.79",
-        "isFree": false,
-        "discountPercent": 40,
-        "reviewLabel": null,
-        "score": 58,
-        "signals": [
-          "24 小时发布窗口",
-          "首发折扣 40%"
-        ],
-        "keywordIdeas": [
-          "Sawedoffmysteries for Kids: The Pond Walk wiki",
-          "Sawedoffmysteries for Kids: The Pond Walk guide",
-          "Sawedoffmysteries for Kids: The Pond Walk walkthrough",
-          "Sawedoffmysteries for Kids: The Pond Walk best build",
-          "Sawedoffmysteries for Kids: The Pond Walk tier list",
-          "Sawedoffmysteries for Kids: The Pond Walk map",
-          "Sawedoffmysteries for Kids: The Pond Walk boss guide",
-          "Sawedoffmysteries for Kids: The Pond Walk items",
-          "Sawedoffmysteries for Kids: The Pond Walk weapons",
-          "Sawedoffmysteries for Kids: The Pond Walk codes",
-          "Sawedoffmysteries for Kids: The Pond Walk achievements",
-          "Sawedoffmysteries for Kids: The Pond Walk calculator"
-        ],
-        "currentPlayers": 0,
-        "playerDelta3h": null,
-        "reviewTotal": null,
-        "reviewDelta6h": null,
-        "evidenceCoverage": 40,
-        "siteScore": null,
-        "confidenceScore": 20,
-        "momentumScore": null,
-        "searchDemandScore": null,
-        "serpOpportunityScore": null,
-        "competitorCount": null,
-        "action": "watch",
-        "confidence": "low",
-        "reasonCodes": [],
-        "missingEvidence": [
-          "PLAYER_HISTORY_3H",
-          "SEARCH",
-          "SERP"
-        ],
-        "searchQueries": [],
-        "matchedIntents": [],
-        "serpProvider": null,
-        "serpResults": [],
-        "trend14d": [],
-        "nextStep": "继续采集玩家历史、搜索与 SERP 证据",
-        "watched": false
-      },
-      "live": {
-        "currentPlayers": 0,
+        "currentPlayers": 3,
         "reviewTotal": null,
         "reviewPositive": null,
         "reviewNegative": null
